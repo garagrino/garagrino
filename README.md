@@ -1,12 +1,12 @@
-<# Hi there, I'm Cheruiyot Kevin 👋
+Hi there, I'm Cheruiyot Kevin 👋
 
-🔹 Aspiring Software Engineer & Cybersecurity learner  
+🔹 A Software Engineer & Cybersecuritist   
 🔹 Building projects, practicing hands-on security labs, and documenting the journey publicly
 
 ---
 
 ## 🚀 Current Focus
-- Learning software engineering fundamentals (data structures, algorithms, system design)  
+- Software engineering fundamentals (data structures, algorithms, system design)  
 - Web development (HTML/CSS/JS + backend) with secure coding practices  
 - Ethical hacking & cyber security labs (TryHackMe, OWASP, HTB)  
 - Creating a portfolio with clear writeups and demo videos
@@ -37,6 +37,7 @@
 ## 📫 Contact
 - GitHub: [github.com/garagrino](https://github.com/garagrino)  
 - Email: cheruiyotkevin399@gmail.com
+-Whatsapp:https://wa.me/message/XUO3FXKFGD67B1
 
 ---
 
